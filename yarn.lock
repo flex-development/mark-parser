@@ -1883,7 +1883,7 @@ __metadata:
     "@flex-development/export-regex": "npm:2.0.0"
     "@flex-development/grease": "npm:3.0.0-alpha.9"
     "@flex-development/import-regex": "npm:3.0.0"
-    "@flex-development/mark": "npm:1.0.0-alpha.15"
+    "@flex-development/mark": "npm:1.0.0-alpha.18"
     "@flex-development/mark-util-character": "npm:1.1.1"
     "@flex-development/mark-util-chunked": "npm:1.1.1"
     "@flex-development/mark-util-symbol": "npm:3.1.0"
@@ -1987,14 +1987,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@flex-development/mark@npm:1.0.0-alpha.15":
-  version: 1.0.0-alpha.15
-  resolution: "@flex-development/mark@npm:1.0.0-alpha.15"
+"@flex-development/mark@npm:1.0.0-alpha.18":
+  version: 1.0.0-alpha.18
+  resolution: "@flex-development/mark@npm:1.0.0-alpha.18"
   dependencies:
     "@flex-development/unist-util-types": "npm:1.6.1"
     "@types/debug": "npm:4.1.13"
     "@types/unist": "npm:3.0.3"
-  checksum: 10/2675f735beba146b10855a669b672b1b7f767b032f5f1d1c89917bf21c13b60dc7d220ffcfd4a34f57e64d198430fd0c0e152bb24d9192ef0331d958114b7d68
+  checksum: 10/cce3876f90a98b13030e7afc9656d0a4527d8f10bf54dd12e20a8b9f7c609036ae5c51e1d54e251c1f47e7dcbf5afe450cf49dd7643c0554ca8ce2602749a2de
   languageName: node
   linkType: hard
 
